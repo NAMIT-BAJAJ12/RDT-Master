@@ -1,0 +1,10 @@
+
+#define MAX_PACKET_SIZE (16 << 10)
+#define MAX_PAYLOAD (MAX_PACKET_SIZE - 128)
+#define PACKET_HEADER_LEN 8
+#define S_PORT 8080
+#define C_PORT 8081
+#define TCP_PORT 8082
+#define SERVER_IP "127.0.0.1"
+#define CHECKPOINT_SZ (1024 << 10)
+#define MAX_CHECKPOINTS 32
